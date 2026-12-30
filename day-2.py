@@ -9,7 +9,7 @@ Created on Tue Dec 29 19:43:51 2026
 from sklearn.linear_model import LinearRegression
 
 X = [[1], [2], [3], [4]]
-y = [15000, 25000, 35000, 45000]
+y = [15000, 22450, 29500, 32405]
 
 # Create model
 model = LinearRegression()
